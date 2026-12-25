@@ -8,6 +8,9 @@ on:
         required: true
         default: 'specs/001-example/tasks.md'
 
+permissions:
+  contents: read
+
 jobs:
   create-issues:
     runs-on: ubuntu-latest
